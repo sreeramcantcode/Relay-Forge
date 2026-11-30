@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/validate-test
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"type\": \"order.created\",\r
+
+    \  \"data\": {\r
+
+    \    \"orderId\": \"ORD-101\",\r
+
+    \    \"amount\": 2500\r
+
+    \  }\r
+
+    }"
+order: 1000
